@@ -125,6 +125,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [Forefront](https://www.forefront.ai/) - A Better ChatGPT Experience.
 - [ChatGPT for Sheets, Docs, Slides, Forms](https://workspace.google.com/marketplace/app/gpt_for_sheets_docs_forms_slides/466607203252) - ChatGPT extension for Google Sheets, Google Docs, Google Slides, Google Forms.
 - [GPT for Gmail](https://workspace.google.com/marketplace/app/gpt_for_gmail_ai_email_assistant_gemini/899305976589) - AI email assistant for Gmail.
+- [CleanTranscript](https://cleantranscript.com/youtube-transcript-for-chatgpt) - Free, zero-login YouTube & Shorts transcript extractor (Web + zero-tracking Chrome, Edge, and Firefox extensions + hosted Remote MCP) that strips timestamps and saves 11%–14% LLM tokens for ChatGPT and Claude.
 
 ### Productivity
 
